@@ -1,0 +1,29 @@
+# Node / frontend
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+*.log
+.env
+.env.*
+!.env.example
+
+# Editor / sistema
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Blender temporários e backups
+*.blend1
+*.blend2
+*.blend@
+*.tmp
+*.bak
+__pycache__/
+
+# Caches e renders temporários
+.cache/
+.tmp/
+renders-temp/
