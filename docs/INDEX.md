@@ -1,35 +1,33 @@
 # Índice da documentação — SENAI Virtual 3D
 
-Esta documentação organiza a visão, os requisitos e as orientações técnicas iniciais do projeto. Os documentos são propostas de trabalho: decisões de stack, arquitetura, prazos e escopo devem ser validadas pelo responsável antes de orientar implementação irreversível.
+A prioridade de execução é a primeira frente 3D. Os demais módulos só serão detalhados após a validação desse marco.
 
-## Documentos
-
-| Documento | Finalidade |
-|---|---|
-| [Plano diretor](PLANO_DIRETOR.md) | Visão, objetivos, escopo do piloto, premissas e governança. |
-| [Requisitos](REQUISITOS.md) | Requisitos funcionais, não funcionais e critérios de aceite. |
-| [Arquitetura](ARQUITETURA.md) | Arquitetura proposta, módulos, tecnologias candidatas e segurança. |
-| [Roadmap](ROADMAP.md) | Etapas, entregas e sequência sugerida de desenvolvimento. |
-| [Pipeline 3D](PIPELINE_3D.md) | Levantamento dos espaços, produção no Blender e otimização dos ativos. |
-| [Agentes de IA](AGENTES_IA.md) | Papéis, limites, fluxo de trabalho e revisão das contribuições dos agentes. |
-| [Decisões técnicas](DECISOES_TECNICAS.md) | Registro de decisões e pontos que ainda precisam de validação. |
+## Leitura recomendada
+1. [Plano diretor](PLANO_DIRETOR.md) — visão, escopo e governança.
+2. [Plano da primeira frente 3D](PLANO_FRENTE_3D.md) — entregáveis, etapas e critérios de aceite imediatos.
+3. [Pipeline 3D](PIPELINE_3D.md) — levantamento, Blender, materiais, exportação e otimização.
+4. [Requisitos](REQUISITOS.md) — requisitos funcionais e não funcionais.
+5. [Arquitetura](ARQUITETURA.md) — tecnologias candidatas e limites técnicos.
+6. [Roadmap](ROADMAP.md) — marcos e dependências.
+7. [Agentes de IA](AGENTES_IA.md) — papéis, delegação e revisão.
+8. [Decisões técnicas](DECISOES_TECNICAS.md) — decisões aprovadas e pendências.
 
 ## Organização do repositório
-
-- `apps/web`: aplicação web e experiência de navegação 3D.
-- `apps/api`: API e serviços de backend, previstos para as etapas em que forem necessários.
-- `packages`: tipos, contratos, validações e componentes compartilháveis.
+- `apps/web`: aplicação web e experiência 3D.
+- `apps/api`: backend futuro; não é prioridade do primeiro marco.
+- `packages`: contratos, tipos e utilitários compartilháveis.
 - `assets-3d/source-blender`: arquivos-fonte de modelagem.
-- `assets-3d/exports-glb`: modelos exportados para a aplicação.
-- `assets-3d/textures`: texturas e recursos visuais.
-- `infrastructure`: configurações de infraestrutura e implantação.
-- `scripts`: automações de apoio ao desenvolvimento.
+- `assets-3d/exports-glb`: modelos exportados.
+- `assets-3d/textures`: texturas.
+- `assets-3d/references`: referências visuais autorizadas.
+- `assets-3d/documentation`: documentação de ativos.
+- `infrastructure`: infraestrutura futura.
+- `scripts`: automações de apoio.
 
-## Regras de governança
-
-1. Trabalhar em tarefas pequenas, com escopo e critérios de aceite explícitos.
-2. Não sobrescrever arquivos-fonte nem remover ativos sem autorização.
-3. Registrar decisões arquiteturais relevantes e suas justificativas.
-4. Exigir revisão humana para segurança, autenticação, permissões, custos, publicação e mudanças estruturais.
-5. Validar desempenho e usabilidade em PC, tablet, celular e telas touch.
-6. Não incluir dados pessoais, imagens ou ambientes restritos sem autorização apropriada.
+## Governança
+- Trabalhar em tarefas pequenas e verificáveis.
+- Preservar fotografias e arquivos-fonte originais.
+- Não inventar medidas; registrar fonte e grau de confiança.
+- Não incluir imagens de pessoas, áreas sensíveis ou informações restritas sem autorização.
+- Exigir revisão humana para segurança, autenticação, permissões, custos, publicação e mudanças estruturais.
+- Não iniciar módulos posteriores antes do aceite da primeira frente 3D.
