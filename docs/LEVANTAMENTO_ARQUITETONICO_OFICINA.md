@@ -57,27 +57,17 @@ Não detalhar telhas, esquadrias, tijolos, instalações ou mobiliário nesta pr
 - Arquivo-fonte editável no Blender e exportação de teste GLB, após validação visual.
 - Revisão humana antes de iniciar detalhamento ou assumir dimensões ainda não confirmadas.
 
-## 6. Orientação da implantação e conexão vertical
+## 6. Orientação da implantação
 
-Referencial confirmado pelo responsável: posicionando-se na fachada curta fechada e olhando ao longo dos 55 m, o **corredor lateral fica à direita**. O lado oposto, à esquerda nesse mesmo referencial, confronta com a **avenida lateral do SENAI**.
+Referencial informado pelo responsável: posicionando-se na fachada curta fechada e olhando ao longo dos 55 m, o **corredor lateral fica à direita**. O lado oposto fica voltado para a **avenida lateral do SENAI**.
 
-Ao final do corredor existe uma **escada com cinco degraus**, com **corrimão central**, que dá acesso a outro piso/nível da edificação.
+### Escopo atual do modelo
 
-### Diretrizes para o blockout
+Nesta etapa, representar somente:
+- o galpão/oficina com as dimensões gerais informadas;
+- o corredor lateral contíguo, com 2 m de largura e 55 m de comprimento;
+- a cobertura indicada no desenho de referência, cobrindo o galpão e o corredor.
 
-- Fixar a orientação da cena conforme o referencial acima; não espelhar o conjunto.
-- Representar a avenida lateral como contexto externo simplificado, sem presumir largura, pavimentação ou elementos urbanos ainda não levantados.
-- Posicionar a escada no término do corredor, indicando a conexão com outro piso.
-- Representar cinco degraus e um corrimão central como geometria provisória; não definir ainda largura, altura de espelho, profundidade de piso, patamares, inclinação ou altura do corrimão sem medição.
-- Não presumir que o outro piso esteja na mesma cota ou qual seja sua configuração. Criar apenas uma indicação volumétrica de continuidade até que o nível superior seja levantado.
+Não incluir escada, outro pavimento, acessos adicionais, avenida modelada ou qualquer elemento externo nesta etapa. Esses componentes só serão acrescentados quando o responsável apresentar referências e confirmar o escopo.
 
-### Pendências específicas
-
-- Medir largura total da escada e largura de cada lado do corrimão.
-- Confirmar se os cinco degraus são todos os degraus do lance visível ou apenas o trecho representado.
-- Medir altura total vencida, espelho, piso, patamar(es), inclinação e dimensões do corrimão.
-- Registrar o sentido de subida e a posição exata da escada em relação ao final do corredor.
-- Levantar a cota e a configuração do piso ao qual a escada dá acesso.
-- Confirmar a distância entre a parede do galpão, a borda do corredor e a avenida lateral.
-
-Esses itens devem permanecer marcados como **não medidos** até confirmação em campo.
+A orientação do corredor à direita e a avenida no lado oposto ficam registradas como informações textuais. A geometria deve permanecer simples e não deve tentar representar elementos externos ainda não documentados.
