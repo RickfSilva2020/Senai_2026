@@ -32,3 +32,7 @@ A prioridade de execução é a primeira frente 3D. Os demais módulos só serã
 - Não incluir imagens de pessoas, áreas sensíveis ou informações restritas sem autorização.
 - Exigir revisão humana para segurança, autenticação, permissões, custos, publicação e mudanças estruturais.
 - Não iniciar módulos posteriores antes do aceite da primeira frente 3D.
+
+## Ambiente 3D — Oficina
+
+- [Levantamento arquitetônico da oficina](LEVANTAMENTO_ARQUITETONICO_OFICINA.md): dimensões, características visíveis, diretrizes do blockout e pendências de medição.
