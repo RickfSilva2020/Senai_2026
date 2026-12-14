@@ -57,17 +57,18 @@ Não detalhar telhas, esquadrias, tijolos, instalações ou mobiliário nesta pr
 - Arquivo-fonte editável no Blender e exportação de teste GLB, após validação visual.
 - Revisão humana antes de iniciar detalhamento ou assumir dimensões ainda não confirmadas.
 
-## 6. Orientação da implantação
+## 6. Implantação e orientação no terreno
 
-Referencial informado pelo responsável: posicionando-se na fachada curta fechada e olhando ao longo dos 55 m, o **corredor lateral fica à direita**. O lado oposto fica voltado para a **avenida lateral do SENAI**.
+A imagem aérea recriada pelo responsável, baseada na vista de satélite, é uma **referência esquemática de implantação**. Ela esclarece a relação do galpão com a escola e com a rua, mas não deve ser tratada como levantamento métrico ou fotografia fiel de detalhes.
+
+Orientação confirmada:
+- O corredor do galpão fica voltado **para dentro do terreno da escola**, e não para a rua.
+- A fachada lateral externa do galpão fica voltada para a rua. Nela aparecem as janelas basculantes; não há entrada nem muro nesse lado, apenas calçada e rua.
+- A outra estrutura com telhado colonial, situada em frente ao galpão na vista aérea, também possui corredor voltado para dentro do terreno. Essa informação serve apenas como contexto de implantação; ela não faz parte do escopo atual de modelagem.
 
 ### Escopo atual do modelo
 
-Nesta etapa, representar somente:
-- o galpão/oficina com as dimensões gerais informadas;
-- o corredor lateral contíguo, com 2 m de largura e 55 m de comprimento;
-- a cobertura indicada no desenho de referência, cobrindo o galpão e o corredor.
+Modelar somente o galpão/oficina e seu corredor lateral. Manter a orientação correta em relação à escola: corredor para o interior do terreno e fachada lateral com janelas voltada para a rua.
 
-Não incluir escada, outro pavimento, acessos adicionais, avenida modelada ou qualquer elemento externo nesta etapa. Esses componentes só serão acrescentados quando o responsável apresentar referências e confirmar o escopo.
+Não modelar nesta etapa a outra estrutura, pátio, rua, calçadas, muros, escadas ou demais edifícios. Esses elementos poderão ser considerados futuramente se forem necessários para contextualização e após novas referências.
 
-A orientação do corredor à direita e a avenida no lado oposto ficam registradas como informações textuais. A geometria deve permanecer simples e não deve tentar representar elementos externos ainda não documentados.
