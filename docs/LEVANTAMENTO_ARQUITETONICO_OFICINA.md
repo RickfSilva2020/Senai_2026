@@ -59,12 +59,19 @@ Não detalhar telhas, esquadrias, tijolos, instalações ou mobiliário nesta pr
 
 ## 6. Implantação e orientação no terreno
 
-A imagem aérea recriada pelo responsável, baseada na vista de satélite, é uma **referência esquemática de implantação**. Ela esclarece a relação do galpão com a escola e com a rua, mas não deve ser tratada como levantamento métrico ou fotografia fiel de detalhes.
+A imagem aérea reconstruída e fornecida pelo responsável em 15/12/2026 passa a ser a **referência visual principal da implantação geral da escola**. Ela representa a configuração espacial considerada mais próxima da realidade pelo responsável. Deve orientar a leitura da posição relativa dos blocos, do galpão, do pátio interno e da rua.
 
-Orientação confirmada:
-- O corredor do galpão fica voltado **para dentro do terreno da escola**, e não para a rua.
+A imagem é uma reconstrução visual baseada em vista de satélite, não um levantamento topográfico ou arquitetônico. Portanto:
+- Usar a imagem para compreender implantação, orientação e relações visuais entre os volumes.
+- Não extrair dimensões exatas, alturas, inclinações ou distâncias métricas apenas da perspectiva.
+- Preservar como medidas dimensionais as cotas informadas diretamente pelo responsável e confirmar em campo as que ainda forem provisórias.
+
+### Orientação confirmada do galpão
+
+- O corredor do galpão fica voltado **para dentro do terreno da escola**.
 - A fachada lateral externa do galpão fica voltada para a rua. Nela aparecem as janelas basculantes; não há entrada nem muro nesse lado, apenas calçada e rua.
-- A outra estrutura com telhado colonial, situada em frente ao galpão na vista aérea, também possui corredor voltado para dentro do terreno. Essa informação serve apenas como contexto de implantação; ela não faz parte do escopo atual de modelagem.
+- O pátio e os demais blocos aparecem atrás do conjunto na imagem e ajudam a orientar a implantação geral.
+- A outra estrutura com telhado colonial também possui corredor voltado para dentro do terreno. Ela serve apenas como contexto e não faz parte do escopo atual.
 
 ### Escopo atual do modelo
 
