@@ -102,3 +102,33 @@ As capturas são perspectivas do Street View e não permitem obter com precisão
 
 Não deduzir essas medidas por proporção da captura. Para o blockout, os vãos podem ser representados provisoriamente; o detalhamento deve aguardar medição ou novas fotos frontais.
 
+## 8. Referências fotográficas do corredor interno
+
+O responsável forneceu duas fotografias reais do corredor, em 15/12/2026. Elas passam a ser referências visuais diretas para o corredor. As fotografias mostram:
+
+- Corredor longitudinal coberto, com circulação livre no centro.
+- Parede do lado interno, junto à oficina, com janelas e pelo menos um vão de porta/portão.
+- Lado oposto aberto, protegido por guarda-corpo metálico escuro contínuo.
+- Guarda-corpo com montantes e travessas horizontais; há também fechamento em tela/grade em trechos inferiores.
+- Pilares repetidos ao longo da borda externa do corredor, com acabamento/revestimento mais escuro na parte inferior e acabamento claro acima.
+- Piso revestido com placas quadradas, visivelmente diferente de um piso industrial bruto.
+- Face inferior da cobertura com painéis metálicos e estrutura de sustentação aparente.
+- Instalações aparentes sob a cobertura, incluindo luminárias e bandejas/eletrocalhas.
+
+### Limites e cuidados
+
+As fotos são perspectivas e não fornecem cotas confiáveis para altura dos pilares, distância entre eixos, altura do guarda-corpo, dimensões das placas, espessuras ou posição exata dos vãos. Não estimar essas medidas como definitivas.
+
+A descrição anterior de telhado colonial cobrindo o galpão e o corredor permanece como informação do desenho geral, mas as fotos do corredor mostram uma face inferior com painéis metálicos. A composição exata da cobertura e a relação entre o telhado principal e essa cobertura do corredor precisam ser confirmadas antes de detalhar o modelo.
+
+### Diretriz de modelagem incremental
+
+Para a próxima versão do blockout, manter galpão e corredor como volumes simples. Em seguida, acrescentar no corredor, em etapa própria e após validação:
+1. parede interna com vãos;
+2. pilares repetidos;
+3. guarda-corpo no lado aberto;
+4. piso revestido;
+5. cobertura e estrutura aparente;
+6. iluminação e instalações aparentes.
+
+Não incluir bancadas, equipamentos, mobiliário ou escada nesta etapa, salvo orientação posterior do responsável.
