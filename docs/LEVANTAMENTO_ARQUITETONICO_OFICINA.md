@@ -79,3 +79,26 @@ Modelar somente o galpão/oficina e seu corredor lateral. Manter a orientação 
 
 Não modelar nesta etapa a outra estrutura, pátio, rua, calçadas, muros, escadas ou demais edifícios. Esses elementos poderão ser considerados futuramente se forem necessários para contextualização e após novas referências.
 
+## 7. Referências da fachada lateral voltada para a rua
+
+O responsável forneceu duas capturas do Google Street View, com data exibida de **julho de 2024**, para documentar a fachada externa.
+
+### Observações visuais que podem orientar a modelagem
+
+- A fachada é uma parede lateral longa, clara, rebocada e sem acesso/portão visível nas imagens.
+- Há uma sequência de janelas/aberturas retangulares repetidas ao longo da parede.
+- As janelas possuem conjuntos de lâminas/painéis horizontais, compatíveis visualmente com as basculantes descritas no levantamento.
+- As aberturas aparecem emolduradas por contornos/requadros salientes em tom cinza.
+- A parede apresenta uma faixa inferior junto ao passeio, com acabamento e tonalidade diferentes do plano principal.
+- A imagem mais aberta mostra a relação da fachada com a rua, o passeio e a esquina/trecho de acesso. A imagem aproximada é a principal referência para estudar o desenho das janelas e seus requadros.
+
+### Limites da interpretação
+
+As capturas são perspectivas do Street View e não permitem obter com precisão:
+- quantidade total e espaçamento exato das janelas ao longo dos 55 m;
+- dimensões reais dos requadros, espessuras, peitoris e alturas de instalação;
+- quantidade exata de lâminas e mecanismo de abertura;
+- dimensões e posição de pilares/elementos estruturais atrás ou entre os vãos.
+
+Não deduzir essas medidas por proporção da captura. Para o blockout, os vãos podem ser representados provisoriamente; o detalhamento deve aguardar medição ou novas fotos frontais.
+
